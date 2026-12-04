@@ -42,4 +42,17 @@ I'm a BCA graduate (2026) from Safi Institute of Advanced Studies, seeking an en
 ## 🚀 Projects
 
 **SOC Monitoring and Threat Detection Platform**
-A
+A platform to collect and analyze security events, identify suspicious activity and support incident analysis.
+
+**Waste Management System** (Python)
+A system to organize and manage waste-handling data and related operations.
+
+## 🎓 Education
+
+**Bachelor of Computer Applications (BCA)**, 2023–2026
+University of Calicut, Safi Institute of Advanced Studies, Ramanattukara
+*Coursework: Data Analytics Using AI, Computer Networks, Data Structures and Algorithms, DBMS*
+
+## 🌐 Languages
+
+English | Malayalam | Hindi
